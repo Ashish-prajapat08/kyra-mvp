@@ -1,0 +1,11 @@
+node_modules
+dist
+.env*
+!.env.example
+.DS_Store
+*.log
+
+film/source/
+.vercel
+reference/
+KYRA_WEBSITE_MVP_MASTER_PROMPT.md

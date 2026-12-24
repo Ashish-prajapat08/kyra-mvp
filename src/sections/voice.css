@@ -1,0 +1,144 @@
+#demo {
+  background: #e4edfa url(/images/sky.webp) center/cover;
+}
+.chat {
+  max-width: 690px;
+  margin: 26px auto 0;
+  text-align: left;
+}
+.chat form {
+  border-radius: 40px;
+  background: white;
+  box-shadow: 0 6px 32px #664a6514;
+  display: flex;
+  padding: 8px;
+  gap: 4px;
+}
+.chat input[type='text'] {
+  min-width: 0;
+  flex: 1;
+}
+.chat .note {
+  text-align: center;
+  margin-top: 18px;
+}
+.chat label {
+  display: block;
+  padding: 14px;
+  background: white;
+  border-radius: 14px;
+  font-size: 14px;
+}
+.suggestions {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 8px;
+  margin-block: 22px;
+}
+.suggestions button {
+  padding: 11px 16px;
+  font-size: 14px;
+  border: 1px solid #15161d33;
+  border-radius: 99px;
+  background: #ffffff65;
+}
+.suggestions button:hover {
+  background: white;
+}
+.turn {
+  padding: 24px;
+  background: #ffffffc9;
+  border-radius: 26px;
+  margin-bottom: 16px;
+  animation: arrive 0.35s both;
+  overflow-wrap: anywhere;
+}
+.turn small {
+  color: #57595e;
+  font-size: 14px;
+  display: block;
+  margin-bottom: 8px;
+}
+.turn .confirm {
+  margin-top: 14px;
+}
+#questions {
+  display: grid;
+  grid-template-columns: 1fr 1.45fr;
+  gap: 5%;
+}
+details {
+  border-bottom: 1px solid #15161d2d;
+}
+summary {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 24px 0;
+  font-weight: 520;
+  letter-spacing: -0.035em;
+  font-size: clamp(17px, 1.45vw, 22px);
+  gap: 18px;
+}
+summary::-webkit-details-marker {
+  display: none;
+}
+summary svg {
+  flex-shrink: 0;
+  transition: transform 0.25s;
+}
+details[open] summary svg {
+  transform: rotate(45deg);
+}
+details p {
+  animation: arrive 0.35s both;
+  color: #474951;
+  max-width: 56ch;
+}
+details a {
+  margin: 16px 0 24px;
+}
+footer {
+  background: var(--ink);
+  color: white;
+  padding: 76px 0 36px;
+}
+footer a:not(.brand) {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 14px;
+  padding: 9px 0;
+}
+footer p {
+  font-size: 13px;
+  border-top: 1px solid #fff4;
+  padding-top: 30px;
+  margin-top: 62px;
+  color: #c1c2c6;
+}
+@media (max-width: 780px) {
+  #questions {
+    grid-template-columns: 1fr;
+    gap: 20px;
+  }
+  #demo .switch button {
+    padding: 11px 14px;
+    font-size: 13px;
+  }
+  .suggestions button {
+    padding: 10px;
+    font-size: 12px;
+    min-height: 44px;
+  }
+  .chat .icon {
+    width: 38px;
+  }
+  .chat form {
+    padding: 5px;
+  }
+  footer .brand {
+    width: 78%;
+  }
+}
